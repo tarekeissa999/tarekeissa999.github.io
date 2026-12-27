@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>طارق عيسى — روائي مصري | Tarek Eissa</title>
-<meta name="description" content="طارق عيسى، روائي وكاتب مصري من أسيوط. مؤلف «Patient 909» و«انتقمت لذاتي» وسلسلة «هيكاتي» ورواية «ملغي»، وصدر له عن دار كتاب رواية «مُرَاقَب» في معرض الكتاب ٢٠٢٧.">
+<meta name="description" content="طارق عيسى، روائي مصري من أسيوط، ماجستير فلسفة التربية الرياضية. مؤلف «Patient 909» و«انتقمت لذاتي (ظل الأفعى)» وسلسلة «هيكاتي» و«ملغي»، و«مُرَاقَب» في معرض الكتاب ٢٠٢٧.">
 <meta name="author" content="طارق عيسى">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://tarekeissa999.github.io/">
@@ -12,13 +12,13 @@
 <meta property="og:locale" content="ar_EG">
 <meta property="og:site_name" content="طارق عيسى">
 <meta property="og:title" content="طارق عيسى — روائي مصري">
-<meta property="og:description" content="روائي وكاتب مصري من أسيوط. «Patient 909»، «انتقمت لذاتي»، «هيكاتي»، «ملغي»، و«مُرَاقَب» في معرض الكتاب ٢٠٢٧.">
+<meta property="og:description" content="روائي مصري يكتب عن الوجه الآخر للإنسان: الخوف والذاكرة والانتقام. «Patient 909»، «انتقمت لذاتي»، «هيكاتي»، «ملغي»، و«مُرَاقَب» ٢٠٢٧.">
 <meta property="og:url" content="https://tarekeissa999.github.io/">
 <meta property="og:image" content="https://tarekeissa999.github.io/portrait.jpg">
 <meta property="og:image:alt" content="صورة طارق عيسى">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="طارق عيسى — روائي مصري">
-<meta name="twitter:description" content="روائي وكاتب مصري من أسيوط. «Patient 909»، «انتقمت لذاتي»، «هيكاتي»، «ملغي»، و«مُرَاقَب» في معرض الكتاب ٢٠٢٧.">
+<meta name="twitter:description" content="روائي مصري يكتب عن الوجه الآخر للإنسان: الخوف والذاكرة والانتقام. «Patient 909»، «انتقمت لذاتي»، «هيكاتي»، «ملغي»، و«مُرَاقَب» ٢٠٢٧.">
 <meta name="twitter:image" content="https://tarekeissa999.github.io/portrait.jpg">
 <meta name="theme-color" content="#f7f3ec">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%23191713'/><text x='50' y='68' font-size='54' font-family='serif' fill='%23f7f3ec' text-anchor='middle'>ط</text></svg>">
@@ -158,9 +158,10 @@
   .w-year.now{color:var(--paper-2);background:var(--accent);border-color:var(--accent)}
 
   /* ---------- links ---------- */
-  .links{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .links{display:flex;flex-wrap:wrap;gap:12px}
   .links a{
-    display:flex;align-items:center;gap:10px;
+    flex:1 1 148px;
+    display:flex;flex-direction:column;align-items:flex-start;gap:8px;
     text-decoration:none;
     background:var(--paper-2);
     border:1px solid var(--line);
@@ -173,7 +174,7 @@
   .links a:hover,.links a:focus-visible{transform:translateY(-2px);border-color:var(--accent)}
   .links svg{width:19px;height:19px;flex:none;fill:currentColor;opacity:.85}
   .links span{line-height:1.3}
-  .links small{display:block;font-size:.75rem;color:var(--muted);font-weight:300;direction:ltr;text-align:right;unicode-bidi:isolate}
+  .links small{display:block;font-size:.75rem;color:var(--muted);font-weight:300;direction:ltr;text-align:left;unicode-bidi:isolate}
 
   footer{
     padding:34px 0 46px;
@@ -196,9 +197,7 @@
     .bio p{text-align:justify;text-justify:inter-word}
     .works{grid-template-columns:1fr 1fr}
     .works li{flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:8px;padding:20px}
-    .links{grid-template-columns:repeat(4,1fr)}
-    .links a{flex-direction:column;align-items:flex-start;gap:8px;padding:16px}
-    .links small{text-align:left}
+    .links a{flex:1 1 150px;padding:16px}
   }
   @media (prefers-color-scheme: dark){
     .portrait{background:#e9e2d5}
@@ -221,7 +220,7 @@
       <div>
         <h1>طارق عيسى</h1>
         <span class="latin">TAREK EISSA</span>
-        <p class="tagline">روائي وكاتب مصري، يكتب النفسي الاجتماعي والغموض.</p>
+        <p class="tagline">روائي مصري، يكتب عن الوجه الآخر للإنسان.</p>
       </div>
     </div>
     <hr class="rule">
@@ -230,8 +229,9 @@
   <main>
     <section class="bio" aria-labelledby="about">
       <h2 id="about">عن الكاتب</h2>
-      <p>طارق عيسى؛ كاتب وروائي مصري من الصعيد، محافظة أسيوط. يمتلك قلمًا يجمع بين دقة البحث الأكاديمي وخيال السرد القصصي، وحاصل على درجة الماجستير في فلسفة التربية الرياضية.</p>
-      <p>بدأ رحلته الأدبية بأعمال تتنوع بين النفسي الاجتماعي والغموض والجريمة، ثم أدب الرسائل، مع رواية «Patient 909» عام ٢٠١٩، ثم رواية «انتقمت لذاتي» عام ٢٠٢٢، وأصدر بعدها جزأين من سلسلة «هيكاتي»: «نبوءة الجبل وسر الكتاب» و«أسطورة التوازن». وصدر له عن دار كتاب رواية «ملغي» عام ٢٠٢٦.</p>
+      <p>طارق عيسى روائي مصري، يكتب عن الوجه الآخر للإنسان: الخوف، والذاكرة، والرغبة في الانتقام. من مواليد ١٩٩٠ في محافظة أسيوط، وحاصل على الماجستير في فلسفة التربية الرياضية، ويجمع في كتابته بين دقة البحث وخيال الحكاية.</p>
+      <p>تتنوع أعماله بين التشويق والغموض والدراما النفسية والعوالم الأسطورية، ويدور محورها حول ما تخفيه النفس خلف ظاهر الأشياء. صدر له «Patient 909» عام ٢٠١٩، و«انتقمت لذاتي (ظل الأفعى)» عن دار دريم بن، وجزآ سلسلة «هيكاتي»: «نبوءة الجبل وسر الكتاب» و«أسطورة التوازن»، ورواية «ملغي» عن دار كتاب للنشر والتوزيع.</p>
+      <p>يصدر له عن دار كتاب رواية «مُرَاقَب» في معرض الكتاب ٢٠٢٧.</p>
     </section>
 
     <section aria-labelledby="works">
@@ -247,9 +247,9 @@
         <li>
           <div>
             <span class="w-title">انتقمت لذاتي</span>
-            <span class="w-sub">رواية</span>
+            <span class="w-sub">دار دريم بن</span>
           </div>
-          <span class="w-year">٢٠٢٢</span>
+          <span class="w-year">٢٠٢٠</span>
         </li>
         <li>
           <div>
@@ -283,6 +283,26 @@
     <section aria-labelledby="links">
       <h2 id="links">تابعني</h2>
       <div class="links">
+        <a href="https://www.instagram.com/tarek_t" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.9.07 1.2.06 1.8.25 2.2.42.6.23 1 .5 1.4.94.44.44.71.84.94 1.4.17.4.36 1 .42 2.2.06 1.3.07 1.7.07 4.9s0 3.6-.07 4.9c-.06 1.2-.25 1.8-.42 2.2a3.9 3.9 0 01-.94 1.4 3.9 3.9 0 01-1.4.94c-.4.17-1 .36-2.2.42-1.3.06-1.7.07-4.9.07s-3.6 0-4.9-.07c-1.2-.06-1.8-.25-2.2-.42a3.9 3.9 0 01-1.4-.94 3.9 3.9 0 01-.94-1.4c-.17-.4-.36-1-.42-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.07-4.9c.06-1.2.25-1.8.42-2.2.23-.6.5-1 .94-1.4.44-.44.84-.71 1.4-.94.4-.17 1-.36 2.2-.42C8.4 2.2 8.8 2.2 12 2.2zm0 1.8c-3.1 0-3.5 0-4.7.07-.9.04-1.4.2-1.7.32-.4.16-.7.35-1 .65-.3.3-.5.6-.65 1-.12.3-.28.8-.32 1.7C3.56 8.9 3.55 9.3 3.55 12s0 3.1.07 4.3c.04.9.2 1.4.32 1.7.16.4.35.7.65 1 .3.3.6.5 1 .65.3.12.8.28 1.7.32 1.2.07 1.6.07 4.7.07s3.5 0 4.7-.07c.9-.04 1.4-.2 1.7-.32.4-.16.7-.35 1-.65.3-.3.5-.6.65-1 .12-.3.28-.8.32-1.7.07-1.2.07-1.6.07-4.3s0-3.1-.07-4.3c-.04-.9-.2-1.4-.32-1.7a2.7 2.7 0 00-.65-1 2.7 2.7 0 00-1-.65c-.3-.12-.8-.28-1.7-.32-1.2-.07-1.6-.07-4.7-.07zm0 3.1a4.9 4.9 0 110 9.8 4.9 4.9 0 010-9.8zm0 1.8a3.1 3.1 0 100 6.2 3.1 3.1 0 000-6.2zm6.3-2.1a1.15 1.15 0 11-2.3 0 1.15 1.15 0 012.3 0z"/></svg>
+          <span>إنستجرام<small>Instagram</small></span>
+        </a>
+        <a href="https://www.tiktok.com/@tarek_eissa" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.6 5.82A5.6 5.6 0 0 1 15.3 2.5h-3.1v13.1a2.6 2.6 0 1 1-2.2-2.57V9.8a5.9 5.9 0 1 0 5.3 5.87V8.9a8.7 8.7 0 0 0 4.6 1.34V7.1a5.5 5.5 0 0 1-3.3-1.28z"/></svg>
+          <span>تيك توك<small>TikTok</small></span>
+        </a>
+        <a href="https://www.youtube.com/@tarekeissa1055" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.2 3.6-6.2 3.6z"/></svg>
+          <span>يوتيوب<small>YouTube</small></span>
+        </a>
+        <a href="https://www.facebook.com/TarekEissa90106" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12a10 10 0 10-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.7-3.9 1.1 0 2.2.2 2.2.2v2.4h-1.2c-1.2 0-1.6.8-1.6 1.6V12h2.7l-.4 2.9h-2.3v7A10 10 0 0022 12z"/></svg>
+          <span>فيسبوك (الصفحة)<small>Facebook Page</small></span>
+        </a>
+        <a href="https://www.facebook.com/tarekissa.a10" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12a10 10 0 10-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.7-3.9 1.1 0 2.2.2 2.2.2v2.4h-1.2c-1.2 0-1.6.8-1.6 1.6V12h2.7l-.4 2.9h-2.3v7A10 10 0 0022 12z"/></svg>
+          <span>فيسبوك (البروفايل)<small>Facebook Profile</small></span>
+        </a>
         <a href="https://www.goodreads.com/author/show/19046328" target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11.4 1.6C5.9 1.6 1.4 6.1 1.4 11.6s4.5 10 10 10c2.6 0 5-.99 6.8-2.6v2.3h1.9V1.9h-1.9v2.4c-1.8-1.7-4.2-2.7-6.8-2.7zm0 1.9c4.5 0 8.1 3.6 8.1 8.1s-3.6 8.1-8.1 8.1-8.1-3.6-8.1-8.1 3.6-8.1 8.1-8.1zm0 1.9a6.2 6.2 0 100 12.4 6.2 6.2 0 000-12.4zm0 1.9a4.3 4.3 0 110 8.6 4.3 4.3 0 010-8.6z"/></svg>
           <span>جودريدز<small>Goodreads</small></span>
@@ -290,14 +310,6 @@
         <a href="https://ketapstore.com/author/147/Tarek%20Eissa" target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.5A2.5 2.5 0 016.5 1H20v18.5H6.5A1.5 1.5 0 005 21V3.5zM6.5 3a.5.5 0 00-.5.5v14.6c.16-.06.33-.1.5-.1H18V3H6.5zM6.5 20a.5.5 0 000 1H20v-1H6.5z"/><path d="M8.5 6h7v1.4h-7zM8.5 9.2h7v1.4h-7z"/></svg>
           <span>كتاپ ستور<small>Ketap Store</small></span>
-        </a>
-        <a href="https://www.facebook.com/TarekEissa90106" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12a10 10 0 10-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.7-3.9 1.1 0 2.2.2 2.2.2v2.4h-1.2c-1.2 0-1.6.8-1.6 1.6V12h2.7l-.4 2.9h-2.3v7A10 10 0 0022 12z"/></svg>
-          <span>فيسبوك<small>Facebook</small></span>
-        </a>
-        <a href="https://www.instagram.com/tarek_t" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.9.07 1.2.06 1.8.25 2.2.42.6.23 1 .5 1.4.94.44.44.71.84.94 1.4.17.4.36 1 .42 2.2.06 1.3.07 1.7.07 4.9s0 3.6-.07 4.9c-.06 1.2-.25 1.8-.42 2.2a3.9 3.9 0 01-.94 1.4 3.9 3.9 0 01-1.4.94c-.4.17-1 .36-2.2.42-1.3.06-1.7.07-4.9.07s-3.6 0-4.9-.07c-1.2-.06-1.8-.25-2.2-.42a3.9 3.9 0 01-1.4-.94 3.9 3.9 0 01-.94-1.4c-.17-.4-.36-1-.42-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.07-4.9c.06-1.2.25-1.8.42-2.2.23-.6.5-1 .94-1.4.44-.44.84-.71 1.4-.94.4-.17 1-.36 2.2-.42C8.4 2.2 8.8 2.2 12 2.2zm0 1.8c-3.1 0-3.5 0-4.7.07-.9.04-1.4.2-1.7.32-.4.16-.7.35-1 .65-.3.3-.5.6-.65 1-.12.3-.28.8-.32 1.7C3.56 8.9 3.55 9.3 3.55 12s0 3.1.07 4.3c.04.9.2 1.4.32 1.7.16.4.35.7.65 1 .3.3.6.5 1 .65.3.12.8.28 1.7.32 1.2.07 1.6.07 4.7.07s3.5 0 4.7-.07c.9-.04 1.4-.2 1.7-.32.4-.16.7-.35 1-.65.3-.3.5-.6.65-1 .12-.3.28-.8.32-1.7.07-1.2.07-1.6.07-4.3s0-3.1-.07-4.3c-.04-.9-.2-1.4-.32-1.7a2.7 2.7 0 00-.65-1 2.7 2.7 0 00-1-.65c-.3-.12-.8-.28-1.7-.32-1.2-.07-1.6-.07-4.7-.07zm0 3.1a4.9 4.9 0 110 9.8 4.9 4.9 0 010-9.8zm0 1.8a3.1 3.1 0 100 6.2 3.1 3.1 0 000-6.2zm6.3-2.1a1.15 1.15 0 11-2.3 0 1.15 1.15 0 012.3 0z"/></svg>
-          <span>إنستجرام<small>Instagram</small></span>
         </a>
       </div>
     </section>
@@ -318,7 +330,7 @@
   "url": "https://tarekeissa999.github.io/",
   "image": "https://tarekeissa999.github.io/portrait.jpg",
   "jobTitle": "روائي وكاتب",
-  "description": "روائي وكاتب مصري من أسيوط، حاصل على درجة الماجستير في فلسفة التربية الرياضية. مؤلف «Patient 909» و«انتقمت لذاتي» وسلسلة «هيكاتي» ورواية «ملغي».",
+  "description": "روائي مصري من مواليد ١٩٩٠ في محافظة أسيوط، حاصل على الماجستير في فلسفة التربية الرياضية. يكتب عن الوجه الآخر للإنسان: الخوف والذاكرة والرغبة في الانتقام. مؤلف «Patient 909» و«انتقمت لذاتي (ظل الأفعى)» وسلسلة «هيكاتي» و«ملغي»، ويصدر له «مُرَاقَب» في معرض الكتاب ٢٠٢٧.",
   "knowsAbout": [
     "الرواية",
     "الأدب العربي",
@@ -328,10 +340,13 @@
     "الفلسفة"
   ],
   "sameAs": [
-    "https://www.goodreads.com/author/show/19046328",
-    "https://ketapstore.com/author/147/Tarek%20Eissa",
+    "https://www.instagram.com/tarek_t",
+    "https://www.tiktok.com/@tarek_eissa",
+    "https://www.youtube.com/@tarekeissa1055",
     "https://www.facebook.com/TarekEissa90106",
-    "https://www.instagram.com/tarek_t"
+    "https://www.facebook.com/tarekissa.a10",
+    "https://www.goodreads.com/author/show/19046328",
+    "https://ketapstore.com/author/147/Tarek%20Eissa"
   ]
 }
 </script>
