@@ -263,6 +263,11 @@
   .mirrors a:hover{border-color:var(--accent)}
   .news details{margin:8px 0 0}
   .news summary{font-size:.8rem;color:var(--muted);cursor:pointer}
+  .photos{display:grid;gap:14px;margin:18px 0 0}
+  .photos figure{margin:0;background:var(--paper-2);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow)}
+  .photos img{width:100%;height:auto;display:block}
+  .photos figcaption{font-size:.82rem;line-height:1.7;color:var(--muted);padding:10px 14px}
+  @media (min-width:680px){.photos{grid-template-columns:1fr 1fr}}
 </style>
 </head>
 <body>
@@ -306,6 +311,20 @@
         <p class="src">الخبر: <a href="https://www.almasryalyoum.com/news/details/1441176" target="_blank" rel="noopener">المصري اليوم</a></p>
       </li>
     </ul>
+
+    <section aria-labelledby="photos">
+      <h2 class="page-title" id="photos">صور من المعرض</h2>
+      <div class="photos">
+        <figure>
+          <img src="images/fair-malghi.jpg" alt="طارق عيسى في معرض القاهرة الدولي للكتاب وفي يده نسخة من رواية ملغي" width="1100" height="1100" loading="lazy" decoding="async">
+          <figcaption>معرض القاهرة الدولي للكتاب ٢٠٢٦ — طارق عيسى وفي يده نسخة من «ملغي»، الصادرة عن دار كتاب للنشر والتوزيع.</figcaption>
+        </figure>
+        <figure>
+          <img src="images/fair-hikati.jpg" alt="طارق عيسى في معرض القاهرة الدولي للكتاب وفي يده نسخة من رواية هيكاتي: نبوءة الجبل وسر الكتاب" width="1100" height="1100" loading="lazy" decoding="async">
+          <figcaption>معرض القاهرة الدولي للكتاب — طارق عيسى وفي يده نسخة من «هيكاتي: نبوءة الجبل وسر الكتاب»، الصادرة عن دار ن للنشر والتوزيع.</figcaption>
+        </figure>
+      </div>
+    </section>
   </main>
   <footer>
     <div>للتواصل: <a href="mailto:mrtarek682@gmail.com" dir="ltr">mrtarek682@gmail.com</a></div>
