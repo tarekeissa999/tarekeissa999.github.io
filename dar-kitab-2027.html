@@ -554,7 +554,8 @@
         var okG=!g.value||li.dataset.g===g.value;
         var show=okT&&okG; li.hidden=!show; if(show)n++;
       });
-      out.textContent = n+' كتاب ظاهر من '+items.length;
+      var ar=function(x){return String(x).replace(/[0-9]/g,function(d){return '٠١٢٣٤٥٦٧٨٩'[d];});};
+      out.textContent = ar(n)+' كتاب ظاهر من '+ar(items.length);
     }
     q.addEventListener('input',apply); g.addEventListener('change',apply); apply();
   })();
