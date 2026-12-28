@@ -244,7 +244,10 @@
   }
 
   .site-head{padding:22px 0 0}
-  .site-head a{font-family:"Amiri",serif;font-size:1.05rem;color:var(--accent);text-decoration:none}
+  .site-head a.brand{font-family:"Amiri",serif;font-size:1.05rem;color:var(--accent);text-decoration:none}
+  .site-nav{display:flex;gap:14px;flex-wrap:wrap}
+  .site-nav a{font-size:.85rem;color:var(--muted);text-decoration:none;border-bottom:1px solid transparent;padding-bottom:2px}
+  .site-nav a:hover,.site-nav a:focus-visible{color:var(--accent);border-bottom-color:var(--accent)}
   .back{display:inline-block;margin:18px 0 0;font-size:.82rem;color:var(--muted);text-decoration:none;border-bottom:1px solid var(--line)}
   .back:hover,.back:focus-visible{color:var(--accent);border-bottom-color:var(--accent)}
   .book{display:grid;grid-template-columns:190px 1fr;gap:22px;align-items:start;margin:22px 0 0;
@@ -267,7 +270,7 @@
 </head>
 <body>
 <div class="wrap">
-  <header class="site-head"><a href="/">طارق عيسى</a></header>
+  <header class="site-head" style="display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap"><a class="brand" href="/">طارق عيسى</a><nav class="site-nav"><a href="/#works">الأعمال</a><a href="/news.html">أخبار</a><a href="/contact.html">تواصل</a></nav></header>
   <a class="back" href="/#works">→ كل الأعمال</a>
   <article class="book">
     <div class="book-cover"><img src="covers/muraqab.jpg" alt="غلاف رواية مُرَاقَب — طارق عيسى" loading="lazy" decoding="async"></div>
